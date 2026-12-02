@@ -8,6 +8,8 @@ here is a link to the [Trello](https://trello.com/b/cfkeg7ga/ardron-universe-pub
 
 So you can keep track of what i SHOULD be doing.
 
+(dec 2026 update...iforgot i had a trello to update lmfao. oh well. ignore that. )
+
 ---
 
 This tracking of work hours and such into github started in July. 
@@ -55,11 +57,11 @@ REMINDER: We fixed the Nullfocus "Multi-Window" bug in September (e.g. if you ha
 
 ---
 
-======================
+====================================================================================================================================
 
 BIG ASS MONTHLY DIVIDER HERE LOL
 
-======================
+====================================================================================================================================
 
 ---
 
