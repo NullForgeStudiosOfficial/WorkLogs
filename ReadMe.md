@@ -53,10 +53,32 @@ REMINDER: We fixed the Nullfocus "Multi-Window" bug in September (e.g. if you ha
 
 (Rather, than going in and fix this manually. I'd rather keep the logs honest, and show what they report. I'm only frightened by what the new logs will say about my overworking habits.)
 
+---
+
+======================
+
+BIG ASS MONTHLY DIVIDER HERE LOL
+
+======================
 
 ---
 
-![octwork](2026/9-2026/Assets/OctSummary.png)
+
+![novwork](2026/11-2026/Assets/NovSummary.png)
+
+
+yeah i was sick a lot... just kinda put up with it until about the 23rd where i legitimately had an episode where i considered it "an Asthma attack"
+Legit couldn't breath or do anything. 
+Most of the time i just lay awake trying to survive, not working. couldn't even sleep. the issues were so severe i'd wake up and had to force myself to breath. 
+
+STILL GOT SHIT DONE THO 💪 fuck you sickness. 
+Got music, and title screens, and pixel art done. not too much coding, but oh well. 
+
+ONTO DECEMBER
+
+---
+
+![octwork](2026/10-2026/Assets/OctSummary.png)
 This just proves I don't know how to take a god damn break. 
 
 October is supposed to be my "off" month. the one where I don't work, and relax a lot, and enjoy the holiday, as its my favorite, and i don't really take days off unless i absolutely have too. 
