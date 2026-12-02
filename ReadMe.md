@@ -14,3 +14,5 @@ So you can keep track of what i SHOULD be doing.
 
 :D ther eused to be a lot more here. 
 i'll just post them in the internal months Summary~
+
+[!2026 Summary](2026/2026Summary.md)

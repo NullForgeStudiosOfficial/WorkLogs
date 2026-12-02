@@ -55,7 +55,7 @@ BIG ASS MONTHLY DIVIDER HERE LOL
 ---
 
 
-![novwork](2026/11-2026/Assets/NovSummary.png)
+![novwork](11-2026/Assets/NovSummary.png)
 
 
 yeah i was sick a lot... just kinda put up with it until about the 23rd where i legitimately had an episode where i considered it "an Asthma attack"
@@ -69,7 +69,7 @@ ONTO DECEMBER
 
 ---
 
-![octwork](2026/10-2026/Assets/OctSummary.png)
+![octwork](10-2026/Assets/OctSummary.png)
 This just proves I don't know how to take a god damn break. 
 
 October is supposed to be my "off" month. the one where I don't work, and relax a lot, and enjoy the holiday, as its my favorite, and i don't really take days off unless i absolutely have too. 
@@ -86,33 +86,33 @@ on to turkey month!
 
 ---
 
-![sepwork](2026/9-2026/Assets/SepSummary.png)
+![sepwork](9-2026/Assets/SepSummary.png)
 Nothing special in september. just... lots of personal life problems, and not a lot of work (least imo)
 
 ===
 
 
 (In aug i changed "Work" to "AuWork". The totals together add up to: 159:41:26 (137:45:37))
-![augwork](2026/8-2026/Assets/Augwork.png)
+![augwork](8-2026/Assets/Augwork.png)
 
 (August i *slightly* fixed the bug? there is 744 hours in august. there is only 727:57 hours logged in august. 16:02 hours are missing. )
 
 ===
 
-![julywork](2026/7-2026/Assets/JulyTotal.png)
+![julywork](7-2026/Assets/JulyTotal.png)
 
 (July has 744 hours in the month. 714:20 hours are tracked. so about 29:39 hours missing.)
 
 ===
 
-![junework](2026/6-2026/Assets/JuneTotal.png)
+![junework](6-2026/Assets/JuneTotal.png)
 
 (June is absolutely fucked. I didn't know the bug existed. June has 720 hours. there is only about 629:21 hours tracked... 90:38 hours missing. Probably all work related.)
 
 ===
 
 (May will be very short hours/total due to only starting on the 22nd when i got NullSuite running.)
-![Maysmal](2026/5-2026/Assets/MaySmall.png)
+![Maysmal](5-2026/Assets/MaySmall.png)
 
 
 ---
